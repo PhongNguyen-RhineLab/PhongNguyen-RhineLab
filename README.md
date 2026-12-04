@@ -5,7 +5,7 @@
 - 🌱 Learning more about **cloud technologies, AI, optimization, and modern software engineering**  
 - 👯 Open to collaborating on **innovative and impactful projects**  
 - 💬 Ask me about **Machine Learning, LLM, NLP, cloud computing, and DevOps**  
-- 📫 Reach me at: **[tuanphong.studybox@gmail.com]**  
+- 📫 Reach me at: **[phong.nguyenductuan@phenikaa-uni.edu.vn]**  
 - ⚡ Fun fact: *I enjoy solving problems with elegant solutions* ✨  
 
 ---
