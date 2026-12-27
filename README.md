@@ -23,6 +23,7 @@
 
 ## 📌 My Research
 
+- Feasible-by-Construction Combinatorial Actions in Hierarchical Multi-Agent Reinforcement Learning
 - Time-Aware and Risk-Aware Electric Vehicle Charging Station Planning via Scenario-Based Global Trajectory Optimization
 - [Budgeted Object Detection via Online Submodular Approximation Algorithm](https://doi.org/10.1007/978-981-92-2587-3_16)
 - An Explainable Artificial Intelligence Approach For Concrete Bridge Damage Detection
